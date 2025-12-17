@@ -1,0 +1,15 @@
+release/AppState.o
+release/Cars.o
+release/Fine.o
+release/Import.o
+release/Rental.o
+release/ReportManager.o
+release/main.o
+release/mainwindow.o
+release/moc_AppState.o
+release/moc_Cars.o
+release/moc_Fine.o
+release/moc_Import.o
+release/moc_Rental.o
+release/moc_ReportManager.o
+release/moc_mainwindow.o

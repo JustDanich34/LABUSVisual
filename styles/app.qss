@@ -1,0 +1,154 @@
+/* Midnight neon theme for the computer-club app */
+
+* {
+  font-family: "SF Pro Display", -apple-system, "Segoe UI", Inter, Roboto, Arial;
+  font-size: 14px;
+  color: #e8edf5;
+}
+
+QMainWindow, QWidget {
+  background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                              stop:0 #0a1426, stop:1 #0f1f3a);
+  color: #e8edf5;
+}
+
+/* Cards / containers */
+QFrame#Card {
+  background: #101a2d;
+  border: 1px solid #1f2f4a;
+  border-radius: 14px;
+  padding: 4px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+QLabel#Title {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+QLabel#Subtitle {
+  color: #8ea2c9;
+}
+
+/* Inputs */
+QLineEdit, QComboBox, QDateEdit {
+  background: #0c1629;
+  border: 1px solid #23385c;
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #e8edf5;
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus {
+  border: 1px solid #4f9cff;
+  box-shadow: 0 0 0 3px rgba(79, 156, 255, 0.18);
+}
+
+/* Buttons */
+QPushButton {
+  background: #0f213c;
+  border: 1px solid #1f3150;
+  border-radius: 12px;
+  padding: 12px 18px;
+  min-height: 40px;
+  min-width: 120px;
+  font-weight: 700;
+}
+
+QPushButton:hover {
+  background: #132a4d;
+}
+
+QPushButton:pressed {
+  background: #0d1f38;
+}
+
+QPushButton#PrimaryButton {
+  background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                              stop:0 #2f7bff, stop:1 #38bdf8);
+  border: 1px solid #2d6eda;
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+QPushButton#PrimaryButton:hover {
+  background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                              stop:0 #2a6ee3, stop:1 #34a9e6);
+}
+
+QPushButton#DangerButton {
+  background: linear-gradient(90deg, #ef4444, #f97316);
+  border: 1px solid #b91c1c;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+QPushButton#DangerButton:hover {
+  background: linear-gradient(90deg, #dc2626, #fb923c);
+}
+
+QPushButton:disabled {
+  color: #7b849b;
+  background: #0f1a2c;
+  border-color: #1c2941;
+}
+
+/* Pills used in legacy cards */
+QLabel#Pill {
+  background: #13233d;
+  border: 1px solid #1f3254;
+  border-radius: 999px;
+  padding: 8px 14px;
+  color: #c7d6f5;
+  font-weight: 700;
+}
+
+/* Shell layout */
+QFrame#TopBar {
+  background: rgba(16, 26, 45, 0.9);
+  border: 1px solid #1f2f4a;
+  border-radius: 14px;
+}
+
+QFrame#SideBar {
+  background: rgba(16, 26, 45, 0.9);
+  border: 1px solid #1f2f4a;
+  border-radius: 14px;
+}
+
+QListWidget#NavList {
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+QListWidget#NavList::item {
+  padding: 12px 14px;
+  margin: 2px 6px;
+  border-radius: 12px;
+}
+
+QListWidget#NavList::item:selected {
+  background: rgba(47, 123, 255, 0.16);
+  color: #7cc0ff;
+  font-weight: 800;
+}
+
+/* Tables */
+QTableWidget {
+  background: #0f1a2c;
+  border: 1px solid #1f2f4a;
+  border-radius: 12px;
+  gridline-color: #1f2f4a;
+}
+
+QHeaderView::section {
+  background: #152543;
+  border: none;
+  border-bottom: 1px solid #22365a;
+  padding: 10px;
+  font-weight: 800;
+  color: #b8c9e9;
+}

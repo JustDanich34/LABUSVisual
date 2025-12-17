@@ -1,0 +1,44 @@
+[
+    {
+        "engine": "Двс",
+        "mark": "Toyota",
+        "model": "mark 2",
+        "price": "1300",
+        "status": "Свободен"
+    },
+    {
+        "engine": "Двс",
+        "mark": "Toyota",
+        "model": "chaser",
+        "price": "1500",
+        "status": "Свободен"
+    },
+    {
+        "engine": "Двс",
+        "mark": "Nissan",
+        "model": "silvia s13",
+        "price": "2300",
+        "status": "Свободен"
+    },
+    {
+        "engine": "Двс",
+        "mark": "Mazda",
+        "model": "rx 7",
+        "price": "2100",
+        "status": "Свободен"
+    },
+    {
+        "engine": "Электро",
+        "mark": "Tesla",
+        "model": "rx 7",
+        "price": "2100",
+        "status": "Свободен"
+    },
+    {
+        "engine": "Двс",
+        "mark": "aa",
+        "model": "mm",
+        "price": "2222",
+        "status": "Свободен"
+    }
+]
